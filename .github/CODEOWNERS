@@ -1,0 +1,24 @@
+# Pull requests that touch these files wait for the camp lead's review. The bot merges every
+# other pull request itself, once CI is green.
+
+# Pipelines, and these rules themselves
+/.github/ @augruber
+/CLAUDE.md @augruber
+/.cursor/rules/ @augruber
+
+# Who may read and write campers' data, and what deploys where
+/firestore.rules @augruber
+/firestore.indexes.json @augruber
+/firestore/ @augruber
+/firebase.json @augruber
+/.firebaserc @augruber
+
+# Dependencies run code during the build and the deploy
+/package.json @augruber
+/package-lock.json @augruber
+
+# Sign-in, admins, and roles
+/src/auth.ts @augruber
+/src/admin.ts @augruber
+/src/roles.ts @augruber
+/src/firebase.ts @augruber
